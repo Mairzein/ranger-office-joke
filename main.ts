@@ -1,15 +1,15 @@
-// One-Line Office Joke Laugh-Off — Entry 2 (RANGER.CO / Welly, Divisi Growth)
-// Baris entry berasal dari staging final Ain: strategi/Ain_Staging_OfficeJoke.md, Entry 2.
+// One-Line Office Joke Laugh-Off — Entry 3 (RANGER.CO / Welly, Divisi Growth)
+// Baris entry berasal dari staging final Ain: strategi/Ain_Staging_OfficeJoke.md, Entry 3.
 // Program menulis tepat 1 baris joke ke /output/entry.txt (BUKAN stdout).
-// Gate make.fun: UTF-8, 1-200 karakter, bukan spasi saja. Baris ini 120 karakter.
+// Gate make.fun: UTF-8, 1-200 karakter, bukan spasi saja. Baris ini 89 karakter.
 // Di luar container grader, MAKEFUN_OUTPUT_DIR menggantikan /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/** Baris Entry 2 — jangan diubah tanpa kunci ulang Fadan/Ain. */
-const ENTRY_LINE = "Our office is open-plan, so everyone can hear me fake a phone call to escape a meeting about scheduling another meeting.";
+/** Baris Entry 3 — jangan diubah tanpa kunci ulang Fadan/Ain. */
+const ENTRY_LINE = "I put \"works well under pressure\" on my resume, and my manager took it as a subscription.";
 
 /** Direktori output grader; env hanya untuk uji lokal di luar container. */
 function outputDir(): string {
